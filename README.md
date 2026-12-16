@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0344-reverse-string) |
 ## Stack
@@ -26,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0344-reverse-string) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->

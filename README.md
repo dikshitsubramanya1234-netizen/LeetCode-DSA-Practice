@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
 ## Trie
 |  |
 | ------- |
@@ -58,4 +59,32 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
+## Sorting
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->

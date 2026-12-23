@@ -87,4 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
+## Math
+|  |
+| ------- |
+| [0367-valid-perfect-square](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0367-valid-perfect-square) |
+## Binary Search
+|  |
+| ------- |
+| [0367-valid-perfect-square](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->

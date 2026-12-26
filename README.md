@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
 ## Trie
@@ -94,5 +95,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0035-search-insert-position) |
 | [0367-valid-perfect-square](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->

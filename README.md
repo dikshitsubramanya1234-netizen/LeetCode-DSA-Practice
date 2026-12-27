@@ -27,12 +27,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0344-reverse-string](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0344-reverse-string) |
 ## Array
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0015-3sum) |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |

@@ -96,14 +96,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0367-valid-perfect-square) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0367-valid-perfect-square) |
 ## Hash Table
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0242-valid-anagram) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

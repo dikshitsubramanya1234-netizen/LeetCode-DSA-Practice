@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0035-search-insert-position) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
 ## Trie
 |  |
@@ -69,11 +70,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0015-3sum) |
+| [0169-majority-element](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
 ## Math
 |  |
@@ -111,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0242-valid-anagram) |
 ## Newton's Method
 |  |
@@ -120,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

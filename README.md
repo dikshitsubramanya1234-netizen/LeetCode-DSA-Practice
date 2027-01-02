@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0039-combination-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0912-sort-an-array) |
@@ -129,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0169-majority-element) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/dikshitsubramanya1234-netizen/LeetCode-DSA-Practice/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
